@@ -1,13 +1,13 @@
-# Tony Collider Tools
+# Zilong Collider Tools
 
-`tony.collider_tools` adds Stage right-click context-menu items for setting collider approximation on USD Mesh prims in Isaac Sim / Omniverse Kit.
+`zilong.collider_tools` adds Stage right-click context-menu items for setting collider approximation on USD Mesh prims in Isaac Sim / Omniverse Kit.
 
 ## Install
 
-1. Copy or keep the `tony.collider_tools` folder inside an extension parent folder.
+1. Copy or keep the `zilong.collider_tools` folder inside an extension parent folder.
 2. In Isaac Sim, open **Window > Extensions**.
 3. Open the Extensions settings/options menu and add this repository's root folder to **Extension Search Paths**.
-4. Search for **Tony Collider Tools** or `tony.collider_tools`.
+4. Search for **Zilong Collider Tools** or `zilong.collider_tools`.
 
 ## Enable
 

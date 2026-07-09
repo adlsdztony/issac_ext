@@ -1,9 +1,9 @@
 [package]
 version = "0.1.0"
-title = "Tony Collider Tools"
+title = "Zilong Collider Tools"
 description = "Stage context-menu tools for setting Mesh collider approximation modes."
 category = "Physics"
-authors = ["Tony"]
+authors = ["Zilong"]
 keywords = ["isaac", "physics", "collision", "collider", "mesh", "stage"]
 readme = "README.md"
 support_level = "Community"
@@ -17,4 +17,4 @@ writeTarget.kit = true
 "omni.usdphysics" = {}
 
 [[python.module]]
-name = "tony.collider_tools"
+name = "zilong.collider_tools"

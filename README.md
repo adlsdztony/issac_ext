@@ -22,7 +22,7 @@ Replace `<repo-url>` with this repository's Git URL. The checkout path does not 
 5. Refresh the extension list if Isaac Sim does not refresh automatically.
 6. You should now see the available extensions in THIRD PARTY tab. Enable the extension you want to use.
 
-Do not add an individual extension folder such as `tony.collider_tools`; add the parent repository folder that contains extension folders.
+Do not add an individual extension folder such as `zilong.collider_tools`; add the parent repository folder that contains extension folders.
 
 ## Enable An Extension
 
@@ -32,7 +32,7 @@ Do not add an individual extension folder such as `tony.collider_tools`; add the
 
 Available extensions:
 
-- `tony.collider_tools`: Stage right-click tools for setting Mesh collider approximation modes.
+- `zilong.collider_tools`: Stage right-click tools for setting Mesh collider approximation modes.
 
 Each extension may also include its own README with usage details.
 

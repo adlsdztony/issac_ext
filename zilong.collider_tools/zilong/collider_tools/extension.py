@@ -11,7 +11,7 @@ import omni.usd
 from pxr import Usd, UsdGeom, UsdPhysics
 
 
-_LOG_PREFIX = "[tony.collider_tools]"
+_LOG_PREFIX = "[zilong.collider_tools]"
 
 
 class Extension(omni.ext.IExt):
