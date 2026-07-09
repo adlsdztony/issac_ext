@@ -1,0 +1,20 @@
+[package]
+version = "0.1.0"
+title = "Tony Collider Tools"
+description = "Stage context-menu tools for setting Mesh collider approximation modes."
+category = "Physics"
+authors = ["Tony"]
+keywords = ["isaac", "physics", "collision", "collider", "mesh", "stage"]
+readme = "README.md"
+support_level = "Community"
+writeTarget.kit = true
+
+[dependencies]
+"omni.kit.context_menu" = {}
+"omni.kit.widget.stage" = {}
+"omni.kit.window.stage" = { optional = true }
+"omni.usd" = {}
+"omni.usdphysics" = {}
+
+[[python.module]]
+name = "tony.collider_tools"
