@@ -7,8 +7,8 @@ This repository contains shared Isaac Sim / Omniverse Kit Python extensions.
 Clone the repository to any local workspace:
 
 ```bash
-git clone https://github.com/adlsdztony/issac_ext.git
-cd issac_ext
+git clone https://github.com/adlsdztony/isaac_ext.git
+cd isaac_ext
 pwd
 ```
 It will print the path you need to add to Isaac Sim Extension.
