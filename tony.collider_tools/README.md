@@ -6,13 +6,7 @@
 
 1. Copy or keep the `tony.collider_tools` folder inside an extension parent folder.
 2. In Isaac Sim, open **Window > Extensions**.
-3. Open the Extensions settings/options menu and add the parent folder to **Extension Search Paths**.
-   For this checkout, add:
-
-   ```text
-   /home/adlsdztony/workspace/issac_ext
-   ```
-
+3. Open the Extensions settings/options menu and add this repository's root folder to **Extension Search Paths**.
 4. Search for **Tony Collider Tools** or `tony.collider_tools`.
 
 ## Enable
