@@ -8,7 +8,7 @@ import carb
 import omni.ext
 import omni.kit.context_menu
 import omni.usd
-from pxr import Usd, UsdGeom, UsdPhysics
+from pxr import PhysxSchema, Usd, UsdGeom, UsdPhysics
 
 
 _LOG_PREFIX = "[zilong.collider_tools]"
@@ -21,6 +21,7 @@ class Extension(omni.ext.IExt):
         ("Convex Hull", "convexHull"),
         ("Convex Decomposition", "convexDecomposition"),
         ("Mesh Simplification", "meshSimplification"),
+        ("Sphere", "boundingSphere"),
         ("Triangle Mesh / None", "none"),
         ("SDF", "sdf"),
     )
@@ -163,6 +164,9 @@ class Extension(omni.ext.IExt):
         if not approximation_attr:
             approximation_attr = mesh_collision_api.CreateApproximationAttr()
         approximation_attr.Set(approximation)
+
+        if approximation == "sdf":
+            self._apply_api_if_missing(mesh_prim, PhysxSchema.PhysxSDFMeshCollisionAPI)
 
     def _apply_api_if_missing(self, prim: Usd.Prim, api_schema: Any) -> None:
         try:

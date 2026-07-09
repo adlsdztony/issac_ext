@@ -20,13 +20,14 @@ Right-click a Mesh or Xform in the Stage tree. If the clicked/selected prim is a
 - `Collider Approximation > Convex Hull`
 - `Collider Approximation > Convex Decomposition`
 - `Collider Approximation > Mesh Simplification`
+- `Collider Approximation > Sphere`
 - `Collider Approximation > Triangle Mesh / None`
 - `Collider Approximation > SDF`
 - `Collider Tools > Select Child Meshes`
 
 The approximation commands recurse under selected or right-clicked Xforms and apply the setting to every nested Mesh. Multiple selected Meshes and multiple selected Xforms are supported.
 
-The extension applies `UsdPhysics.CollisionAPI` and `UsdPhysics.MeshCollisionAPI` to each Mesh if they are missing, then sets `physics:approximation`. It does not add a rigid body.
+The extension applies `UsdPhysics.CollisionAPI` and `UsdPhysics.MeshCollisionAPI` to each Mesh if they are missing, then sets `physics:approximation`. For SDF, it also applies `PhysxSchema.PhysxSDFMeshCollisionAPI`. It does not add a rigid body.
 
 `Collider Tools > Select Child Meshes` selects all Mesh prims found under the selected or right-clicked target.
 
@@ -37,5 +38,6 @@ After each operation, the Isaac Sim log reports the number of Mesh prims process
 - **Convex Hull** (`convexHull`): A fast single convex shape around the Mesh. Useful for dynamic objects where accuracy can be approximate.
 - **Convex Decomposition** (`convexDecomposition`): Splits a complex shape into multiple convex pieces. Useful when a single convex hull is too coarse.
 - **Mesh Simplification** (`meshSimplification`): Uses a simplified collision mesh. Useful for balancing collision fidelity and performance.
+- **Sphere** (`boundingSphere`): Uses a bounding sphere computed around the Mesh. Useful for simple dynamic collision.
 - **Triangle Mesh / None** (`none`): Uses triangle mesh behavior where supported by the simulator. Useful for static environment geometry.
 - **SDF** (`sdf`): Uses signed distance field collision. Useful for detailed collision on supported Meshes and workflows.
