@@ -1,0 +1,26 @@
+[package]
+version = "0.1.0"
+title = "Zilong Isaac MCP Bridge"
+description = "Background-only Isaac Sim bridge for a standalone MCP server."
+category = "AI"
+authors = ["Zilong"]
+keywords = ["isaac", "omniverse", "mcp", "bridge", "usd", "physics"]
+readme = "README.md"
+support_level = "Community"
+writeTarget.kit = true
+
+[dependencies]
+"omni.kit.commands" = {}
+"omni.kit.viewport.utility" = { optional = true }
+"omni.timeline" = {}
+"omni.usd" = {}
+"omni.usd.schema.physx" = {}
+"omni.usdphysics" = {}
+
+[settings]
+exts."zilong.isaac_agent".rpc.host = "127.0.0.1"
+exts."zilong.isaac_agent".rpc.port = 8765
+
+[[python.module]]
+name = "zilong.isaac_agent"
+path = "python"

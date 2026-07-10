@@ -33,8 +33,15 @@ Do not add an individual extension folder such as `zilong.collider_tools`; add t
 Available extensions:
 
 - `zilong.collider_tools`: Stage right-click tools for setting Mesh collider approximation modes.
+- `zilong.isaac_agent`: Isaac Sim bridge extension with its companion MCP server in
+  `zilong.isaac_agent/mcp_server`.
 
 Each extension may also include its own README with usage details.
+
+Standalone services:
+
+- `zilong.isaac_agent/mcp_server`: MCP server named `isaac-codex`; run it as a
+  separate process after enabling `zilong.isaac_agent`.
 
 ## Develop
 
